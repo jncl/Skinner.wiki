@@ -94,8 +94,8 @@ _Module settings_
   * **buttonborders** - Toggle the skinning of the Button Borders
   * **checkbuttons** - Toggle the skinning of the Check Buttons
   * _Item Quality Border settings_ (Only appears when AdiBags, Fizzle, oGlowClassic or XLoot AddOns are loaded)
-    * file - Enter a Border Texture filename
-    * texture - Choose the Texture for the Border
+    * **file** - Enter a Border Texture filename
+    * **texture** - Choose the Texture for the Border
 
 _Change ViewPort settings_
 * **shown** - Toggle the Viewport Bars
