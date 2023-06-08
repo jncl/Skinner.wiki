@@ -378,7 +378,7 @@ _Change User Interface settings_
     * **extraab** - Toggle the skinning of the Extra Action Button (Retail only)
 
   * _Change the Minimap Button settings_
-    * **skin** - Toggle the skinning of the Minimap Buttonsx
+    * **skin** - Toggle the skinning of the Minimap Buttons
     * **style** - Toggle the style of the Minimap Buttons
 
   * _Change the Minimap Options settings_
