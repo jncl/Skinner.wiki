@@ -158,7 +158,7 @@ _Change the Unit Frame settings_ (Not Retail)
 
 ***
 
-###NPC Frames
+### NPC Frames
 _Change NPC Frame settings_
 * **none** - Disable ALL NPC Frames from being skinned
 * **alliedracesui** - Toggle the skinning of the Allied Races UI (Retail only)
@@ -193,7 +193,7 @@ _Change NPC Frame settings_
 
 ***
 
-###Player Frames
+### Player Frames
 _Change Player Frames settings_
 * **none** - Disable ALL Player Frames from being skinned
 * **encounterjournal** - Toggle the skinning of the Adventure Guide
@@ -257,7 +257,7 @@ _Change Player Frames settings_
 
 ***
 
-###UI Frames
+### UI Frames
 _Change User Interface settings_
 * **none** - Disable ALL UI Frames from being skinned
 * **addonlist** - Toggle the skinning of the Addon List Frame
