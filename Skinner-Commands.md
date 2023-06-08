@@ -122,7 +122,9 @@ _Change the TopFrame settings_
 * **fheight** - Set the Fade Height of the TopFrame (/RL)
 
 _Change the MiddleFrame(s) settings_
+
 **N.B.** to move a MiddleFrame hold the Alt key whilst moving the mouse, to resize a MiddleFrame hold the Ctrl key whilst moving the mouse
+
 * **lock** - Toggle the Frame Lock
 * **fixedfh** - Fix the Height of the Fade Effect (/RL)
 * **colour** - Change the Colour (/RL)
